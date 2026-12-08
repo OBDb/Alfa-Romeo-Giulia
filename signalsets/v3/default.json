@@ -2,7 +2,7 @@
   "commands": [
 { "hdr": "7E1", "rax": "7E9", "cmd": {"22": "04FE"}, "freq": 1, "dbgfilter": { "to": 2017, "from": 2019 },
   "signals": [
-    {"id": "GIULIA_ATF_T", "path": "Transmission", "fmt": { "len": 8, "max": 300, "min": -30, "mul": 1.8, "add": -40, "unit": "fahrenheit" }, "name": "Transmission temperature"}
+    {"id": "GIULIA_ATF_T", "path": "Transmission", "fmt": { "len": 8, "max": 300, "min": -30, "mul": 1.8, "add": -40, "unit": "fahrenheit" }, "name": "Transmission temperature", "suggestedMetric": "transmissionFluidTemperature"}
   ]},
 { "hdr": "DA10", "rax": "10", "dbg": true, "cmd": {"22": "1309"}, "freq": 1,
   "signals": [
@@ -62,7 +62,7 @@
   ]},
 { "hdr": "DA18", "rax": "18", "dbg": true, "cmd": {"22": "1C43"}, "freq": 5,
   "signals": [
-    {"id": "GIULIA_ATF_T_DA18", "path": "Transmission", "fmt": { "len": 16, "max": 32717, "min": -32818, "add": -50, "sign": true, "unit": "celsius" }, "name": "Transmission fluid temperature"}
+    {"id": "GIULIA_ATF_T_DA18", "path": "Transmission", "fmt": { "len": 16, "max": 32717, "min": -32818, "add": -50, "sign": true, "unit": "celsius" }, "name": "Transmission fluid temperature", "suggestedMetric": "transmissionFluidTemperature"}
   ]},
 { "hdr": "DA18", "rax": "18", "dbg": true, "cmd": {"22": "1C46"}, "freq": 5,
   "signals": [
