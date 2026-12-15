@@ -4,6 +4,30 @@
   "signals": [
     {"id": "GIULIA_ATF_T", "path": "Transmission", "fmt": { "len": 8, "max": 300, "min": -30, "mul": 1.8, "add": -40, "unit": "fahrenheit" }, "name": "Transmission temperature", "suggestedMetric": "transmissionFluidTemperature"}
   ]},
+{ "hdr": "DA10", "rax": "10", "dbg": true, "cmd": {"22": "1000"}, "freq": 0.25,
+  "signals": [
+    {"id": "GIULIA_RPM", "path": "Engine", "fmt": { "len": 16, "max": 16383, "div": 4, "unit": "rpm" }, "name": "Engine speed"}
+  ]},
+{ "hdr": "DA10", "rax": "10", "dbg": true, "cmd": {"22": "1001"}, "freq": 1,
+  "signals": [
+    {"id": "GIULIA_FUEL_TANK_LEVEL", "path": "Engine", "fmt": { "len": 8, "max": 100, "mul": 20, "div": 51, "unit": "percent" }, "name": "Fuel tank level"}
+  ]},
+{ "hdr": "DA10", "rax": "10", "dbg": true, "cmd": {"22": "1002"}, "freq": 0.25,
+  "signals": [
+    {"id": "GIULIA_VSS", "path": "Engine", "fmt": { "len": 16, "max": 528, "div": 124, "unit": "kilometersPerHour" }, "name": "Vehicle speed"}
+  ]},
+{ "hdr": "DA10", "rax": "10", "dbg": true, "cmd": {"22": "1003"}, "freq": 5,
+  "signals": [
+    {"id": "GIULIA_ECT", "path": "Engine", "fmt": { "len": 16, "max": 1270, "min": -40, "div": 50, "add": -40, "unit": "celsius" }, "name": "Engine coolant temperature"}
+  ]},
+{ "hdr": "DA10", "rax": "10", "dbg": true, "cmd": {"22": "1009"}, "freq": 30,
+  "signals": [
+    {"id": "GIULIA_TIME_SINCE_ENG_START", "path": "Engine", "fmt": { "len": 16, "max": 16383, "div": 4, "unit": "minutes" }, "name": "Time since engine start"}
+  ]},
+{ "hdr": "DA10", "rax": "10", "dbg": true, "cmd": {"22": "1302"}, "freq": 5,
+  "signals": [
+    {"id": "GIULIA_EOT", "path": "Engine", "fmt": {"bix": 8, "len": 8, "max": 255, "unit": "celsius" }, "name": "Engine oil temperature"}
+  ]},
 { "hdr": "DA10", "rax": "10", "dbg": true, "cmd": {"22": "1309"}, "freq": 1,
   "signals": [
     {"id": "GIULIA_OIL_P_SENS_ADC", "path": "Engine", "fmt": { "len": 16, "max": 65.53, "div": 1000, "unit": "volts" }, "name": "Oil pressure sensor ADC"}
@@ -44,13 +68,169 @@
   "signals": [
     {"id": "GIULIA_INJ_TIME", "path": "Engine", "fmt": { "len": 16, "max": 131, "div": 500, "unit": "milliseconds" }, "name": "Injection time"}
   ]},
+{ "hdr": "DA10", "rax": "10", "dbg": true, "cmd": {"22": "18BA"}, "freq": 5,
+  "signals": [
+    {"id": "GIULIA_EXH_GAS_T", "path": "Engine", "fmt": { "len": 8, "max": 1225, "min": -50, "mul": 5, "add": -50, "unit": "celsius" }, "name": "Exhaust gas temperature"}
+  ]},
+{ "hdr": "DA10", "rax": "10", "dbg": true, "cmd": {"22": "1923"}, "freq": 1,
+  "signals": [
+    {"id": "GIULIA_CLU_STAT", "path": "Transmission", "fmt": { "len": 8, "max": 255, "unit": "scalar" }, "name": "Clutch status"}
+  ]},
+{ "hdr": "DA10", "rax": "10", "dbg": true, "cmd": {"22": "1924"}, "freq": 0.25,
+  "signals": [
+    {"id": "GIULIA_THROTTLE_1", "path": "Engine", "fmt": { "len": 16, "max": 100, "mul": 20, "div": 13107, "unit": "percent" }, "name": "Throttle 1"}
+  ]},
+{ "hdr": "DA10", "rax": "10", "dbg": true, "cmd": {"22": "1925"}, "freq": 0.25,
+  "signals": [
+    {"id": "GIULIA_THROTTLE_2", "path": "Engine", "fmt": { "len": 16, "max": 100, "mul": 20, "div": 13107, "unit": "percent" }, "name": "Throttle 2"}
+  ]},
+{ "hdr": "DA10", "rax": "10", "dbg": true, "cmd": {"22": "1926"}, "freq": 0.25,
+  "signals": [
+    {"id": "GIULIA_THROTTLE_3", "path": "Engine", "fmt": { "len": 16, "max": 266, "mul": 25, "div": 6144, "unit": "percent" }, "name": "Throttle 3"}
+  ]},
+{ "hdr": "DA10", "rax": "10", "dbg": true, "cmd": {"22": "192A"}, "freq": 1,
+  "signals": [
+    {"id": "GIULIA_CRUISE_CTRL_192A", "path": "Engine", "fmt": { "len": 16, "max": 65535, "unit": "scalar" }, "name": "Cruise control, 192A"}
+  ]},
+{ "hdr": "DA10", "rax": "10", "dbg": true, "cmd": {"22": "192B"}, "freq": 0.25,
+  "signals": [
+    {"id": "GIULIA_CRUISE_CTRL_SPD", "path": "Engine", "fmt": { "len": 16, "max": 513, "div": 128, "add": 2.007812, "unit": "kilometersPerHour" }, "name": "Cruise control speed"}
+  ]},
+{ "hdr": "DA10", "rax": "10", "dbg": true, "cmd": {"22": "192D"}, "freq": 0.25,
+  "signals": [
+    {"id": "GIULIA_CURRENT_ENGAGED_GEAR", "path": "Transmission", "fmt": { "len": 8, "max": 255, "unit": "scalar" }, "name": "Current engaged gear"}
+  ]},
 { "hdr": "DA10", "rax": "10", "dbg": true, "cmd": {"22": "192F"}, "freq": 1,
   "signals": [
     {"id": "GIULIA_AC_P", "path": "Engine", "fmt": { "len": 16, "max": 655350, "mul": 10, "unit": "unknown" }, "name": "Air conditioning pressure"}
   ]},
+{ "hdr": "DA10", "rax": "10", "dbg": true, "cmd": {"22": "1936"}, "freq": 1,
+  "signals": [
+    {"id": "GIULIA_TURBO_INLET_AIR_T_V", "path": "Engine", "fmt": { "len": 16, "max": 6.55, "div": 10000, "unit": "volts" }, "name": "Turbo inlet air temperature sensor voltage"}
+  ]},
+{ "hdr": "DA10", "rax": "10", "dbg": true, "cmd": {"22": "193A"}, "freq": 1,
+  "signals": [
+    {"id": "GIULIA_BOOST_OVERPRESSURE", "path": "Engine", "fmt": { "len": 16, "max": 327, "min": -327, "div": 100, "sign": true, "unit": "scalar" }, "name": "Boost relief valve"}
+  ]},
+{ "hdr": "DA10", "rax": "10", "dbg": true, "cmd": {"22": "193C"}, "freq": 1,
+  "signals": [
+    {"id": "GIULIA_AIR_MASS_MEAS", "path": "Engine", "fmt": { "len": 16, "max": 21845, "div": 3, "unit": "scalar" }, "name": "Air mass measured"}
+  ]},
+{ "hdr": "DA10", "rax": "10", "dbg": true, "cmd": {"22": "193D"}, "freq": 1,
+  "signals": [
+    {"id": "GIULIA_AIR_MASS_REQ", "path": "Engine", "fmt": { "len": 16, "max": 21845, "div": 3, "unit": "scalar" }, "name": "Air mass requested"}
+  ]},
+{ "hdr": "DA10", "rax": "10", "dbg": true, "cmd": {"22": "193F"}, "freq": 5,
+  "signals": [
+    {"id": "GIULIA_AIR_FLOW_METER_T", "path": "Engine", "fmt": { "len": 16, "max": 1270, "min": -40, "div": 50, "add": -40, "unit": "celsius" }, "name": "Air flow meter temperature"}
+  ]},
+{ "hdr": "DA10", "rax": "10", "dbg": true, "cmd": {"22": "194D"}, "freq": 1,
+  "signals": [
+    {"id": "GIULIA_OIL_P_STAT", "path": "Engine", "fmt": { "len": 8, "max": 255, "unit": "scalar" }, "name": "Oil pressure status"}
+  ]},
+{ "hdr": "DA10", "rax": "10", "dbg": true, "cmd": {"22": "194E"}, "freq": 1,
+  "signals": [
+    {"id": "GIULIA_ENG_OIL_LEVEL_10", "path": "Engine", "fmt": { "len": 16, "max": 6553, "div": 10, "unit": "millimeters" }, "name": "Engine oil level"}
+  ]},
+{ "hdr": "DA10", "rax": "10", "dbg": true, "cmd": {"22": "194F"}, "freq": 1,
+  "signals": [
+    {"id": "GIULIA_VARIABLE_OIL_PMP_POS", "path": "Engine", "fmt": { "len": 8, "max": 255, "unit": "scalar" }, "name": "Variable oil pump position"}
+  ]},
+{ "hdr": "DA10", "rax": "10", "dbg": true, "cmd": {"22": "1955"}, "freq": 5,
+  "signals": [
+    {"id": "GIULIA_BAT_V", "path": "Engine", "fmt": { "len": 16, "max": 32.76, "div": 2000, "unit": "volts" }, "name": "Battery voltage"}
+  ]},
+{ "hdr": "DA10", "rax": "10", "dbg": true, "cmd": {"22": "1956"}, "freq": 1,
+  "signals": [
+    {"id": "GIULIA_AIR_P", "path": "Engine", "fmt": { "len": 16, "max": 3276, "min": -3276, "div": 10, "add": -3276.8, "unit": "kilopascal" }, "name": "Air pressure"}
+  ]},
+{ "hdr": "DA10", "rax": "10", "dbg": true, "cmd": {"22": "1959"}, "freq": 1,
+  "signals": [
+    {"id": "GIULIA_BOOST_P_REQ", "path": "Engine", "fmt": { "len": 16, "max": 31.76, "min": -33.76, "div": 1000, "add": -33.768, "unit": "bars" }, "name": "Boost pressure requested"}
+  ]},
+{ "hdr": "DA10", "rax": "10", "dbg": true, "cmd": {"22": "195A"}, "freq": 1,
+  "signals": [
+    {"id": "GIULIA_BOOST_P", "path": "Engine", "fmt": { "len": 16, "max": 31.76, "min": -33.76, "div": 1000, "add": -33.768, "unit": "bars" }, "name": "Boost pressure"}
+  ]},
+{ "hdr": "DA10", "rax": "10", "dbg": true, "cmd": {"22": "195B"}, "freq": 1,
+  "signals": [
+    {"id": "GIULIA_BOOST_P_SENS_V", "path": "Engine", "fmt": { "len": 16, "max": 6.55, "div": 10000, "unit": "volts" }, "name": "Boost pressure sensor voltage"}
+  ]},
+{ "hdr": "DA10", "rax": "10", "dbg": true, "cmd": {"22": "1961"}, "freq": 1,
+  "signals": [
+    {"id": "GIULIA_CRUISE_CTRL_1961", "path": "Engine", "fmt": { "len": 16, "max": 65535, "unit": "scalar" }, "name": "Cruise control, 1961"}
+  ]},
+{ "hdr": "DA10", "rax": "10", "dbg": true, "cmd": {"22": "1963"}, "freq": 1,
+  "signals": [
+    {"id": "GIULIA_TURBO_CTRL_STAT", "path": "Engine", "fmt": { "len": 8, "max": 255, "unit": "scalar" }, "name": "Turbo control status"}
+  ]},
 { "hdr": "DA10", "rax": "10", "dbg": true, "cmd": {"22": "19BD"}, "freq": 1,
   "signals": [
     {"id": "GIULIA_BAT_ST_CHG", "path": "Battery", "fmt": { "len": 8, "max": 255, "unit": "percent" }, "name": "Battery state of charge"}
+  ]},
+{ "hdr": "DA10", "rax": "10", "dbg": true, "cmd": {"22": "1B00"}, "freq": 1,
+  "signals": [
+    {"id": "GIULIA_START_STOP_STAT", "path": "Engine", "fmt": { "len": 8, "max": 255, "unit": "scalar" }, "name": "Start-stop status"}
+  ]},
+{ "hdr": "DA10", "rax": "10", "dbg": true, "cmd": {"22": "1B02"}, "freq": 1,
+  "signals": [
+    {"id": "GIULIA_START_STOP_REQ", "path": "Engine", "fmt": { "len": 8, "max": 255, "unit": "scalar" }, "name": "Start-stop request"}
+  ]},
+{ "hdr": "DA10", "rax": "10", "dbg": true, "cmd": {"22": "1B0D"}, "freq": 1,
+  "signals": [
+    {"id": "GIULIA_START_STOP_TEMPORARY", "path": "Engine", "fmt": {"bix": 56, "len": 8, "max": 255, "unit": "scalar" }, "name": "Start-stop temporary deactivation"}
+  ]},
+{ "hdr": "DA10", "rax": "10", "dbg": true, "cmd": {"22": "2001"}, "freq": 30,
+  "signals": [
+    {"id": "GIULIA_ODO_2001", "path": "Engine", "fmt": { "len": 24, "max": 1677721, "div": 10, "unit": "kilometers" }, "name": "Odometer, 2001"}
+  ]},
+{ "hdr": "DA10", "rax": "10", "dbg": true, "cmd": {"22": "2002"}, "freq": 30,
+  "signals": [
+    {"id": "GIULIA_ODO_LAST_PROGRAMMING", "path": "Engine", "fmt": { "len": 24, "max": 1677721, "div": 10, "unit": "kilometers" }, "name": "Odometer at last programming"}
+  ]},
+{ "hdr": "DA10", "rax": "10", "dbg": true, "cmd": {"22": "2003"}, "freq": 1,
+  "signals": [
+    {"id": "GIULIA_NUM_PROGRAMMINGS", "path": "Engine", "fmt": { "len": 8, "max": 255, "unit": "scalar" }, "name": "Number of programmings"}
+  ]},
+{ "hdr": "DA10", "rax": "10", "dbg": true, "cmd": {"22": "2004"}, "freq": 0.25,
+  "signals": [
+    {"id": "GIULIA_OUT_RANGE_RPM", "path": "Engine", "fmt": { "len": 8, "max": 255, "unit": "scalar" }, "name": "Out-of-range RPM"}
+  ]},
+{ "hdr": "DA10", "rax": "10", "dbg": true, "cmd": {"22": "2005"}, "freq": 0.25,
+  "signals": [
+    {"id": "GIULIA_MAX_RPM", "path": "Engine", "fmt": { "len": 8, "max": 255, "unit": "rpm" }, "name": "Maximum RPM"}
+  ]},
+{ "hdr": "DA10", "rax": "10", "dbg": true, "cmd": {"22": "380C"}, "freq": 3600,
+  "signals": [
+    {"id": "GIULIA_OIL_CHANGE_CNT", "path": "Engine", "fmt": { "len": 8, "max": 255, "unit": "scalar" }, "name": "Oil change counter, automatic reset"}
+  ]},
+{ "hdr": "DA10", "rax": "10", "dbg": true, "cmd": {"22": "380D"}, "freq": 3600,
+  "signals": [
+    {"id": "GIULIA_OIL_CHANGE_CNT_MANUAL", "path": "Engine", "fmt": { "len": 8, "max": 255, "unit": "scalar" }, "name": "Oil change counter, manual reset"}
+  ]},
+{ "hdr": "DA10", "rax": "10", "dbg": true, "cmd": {"22": "380E"}, "freq": 30,
+  "signals": [
+    {"id": "GIULIA_ODO_LAST_OIL_CHANGE", "path": "Engine", "fmt": { "len": 24, "max": 1677721, "div": 10, "unit": "kilometers" }, "name": "Odometer at last oil change"}
+  ]},
+{ "hdr": "DA10", "rax": "10", "dbg": true, "cmd": {"22": "3810"}, "freq": 30,
+  "signals": [
+    {"id": "GIULIA_DIST_NEXT_OIL_CHANGE", "path": "Engine", "fmt": { "len": 16, "max": 655350, "mul": 10, "unit": "kilometers" }, "name": "Distance to next oil change"}
+  ]},
+{ "hdr": "DA10", "rax": "10", "dbg": true, "cmd": {"22": "3813"}, "freq": 1,
+  "signals": [
+    {"id": "GIULIA_OIL_QUALITY", "path": "Engine", "fmt": { "len": 16, "max": 100, "mul": 20, "div": 13107, "unit": "percent" }, "name": "Oil quality degradation"}
+  ]},
+{ "hdr": "DA10", "rax": "10", "dbg": true, "cmd": {"22": "3814"}, "freq": 30,
+  "signals": [
+    {"id": "GIULIA_ODO_3814", "path": "Engine", "fmt": { "len": 32, "max": 4294967, "div": 1000, "unit": "kilometers" }, "name": "Odometer, 3814"}
+  ]},
+{ "hdr": "DA10", "rax": "10", "dbg": true, "cmd": {"22": "3969"}, "freq": 1,
+  "signals": [
+    {"id": "GIULIA_TIME_LOW_OIL_P_WHILE", "path": "Engine", "fmt": { "len": 16, "max": 65535, "unit": "scalar" }, "name": "Time with low oil pressure while running"}
+  ]},
+{ "hdr": "DA10", "rax": "10", "dbg": true, "cmd": {"22": "3975"}, "freq": 1,
+  "signals": [
+    {"id": "GIULIA_CRUISE_CTRL", "path": "Engine", "fmt": { "len": 16, "max": 65535, "unit": "scalar" }, "name": "Cruise control regulation"}
   ]},
 { "hdr": "DA10", "rax": "10", "dbg": true, "cmd": {"22": "3A41"}, "freq": 1,
   "signals": [
@@ -59,6 +239,26 @@
 { "hdr": "DA10", "rax": "10", "dbg": true, "cmd": {"22": "3A48"}, "freq": 1,
   "signals": [
     {"id": "GIULIA_ENG_OIL_LEVEL_RAW", "path": "Engine", "fmt": { "len": 16, "max": 2047, "div": 32, "unit": "millimeters" }, "name": "Engine oil level raw value"}
+  ]},
+{ "hdr": "DA10", "rax": "10", "dbg": true, "cmd": {"22": "3A58"}, "freq": 5,
+  "signals": [
+    {"id": "GIULIA_INT_MANIFOLD_T", "path": "Engine", "fmt": { "len": 8, "max": 215, "min": -40, "add": -40, "unit": "celsius" }, "name": "Intake manifold temperature, before intercooler"}
+  ]},
+{ "hdr": "DA18", "rax": "18", "dbg": true, "cmd": {"22": "04FE"}, "freq": 5,
+  "signals": [
+    {"id": "GIULIA_GEARBOX_OIL_T", "path": "Control", "fmt": { "len": 8, "max": 215, "min": -40, "add": -40, "unit": "celsius" }, "name": "Gearbox oil temperature"}
+  ]},
+{ "hdr": "DA18", "rax": "18", "dbg": true, "cmd": {"22": "0518"}, "freq": 1,
+  "signals": [
+    {"id": "GIULIA_DRIVE_MODE_SELECTOR_0518", "path": "Control", "fmt": { "len": 8, "max": 255, "unit": "scalar" }, "name": "Drive mode selector, 0518"}
+  ]},
+{ "hdr": "DA18", "rax": "18", "dbg": true, "cmd": {"22": "0540"}, "freq": 1,
+  "signals": [
+    {"id": "GIULIA_DRIVE_MODE_SELECTOR_0540", "path": "Control", "fmt": {"bix": 16, "len": 8, "max": 255, "unit": "scalar" }, "name": "Drive mode selector, 0540"}
+  ]},
+{ "hdr": "DA18", "rax": "18", "dbg": true, "cmd": {"22": "1018"}, "freq": 0.25,
+  "signals": [
+    {"id": "GIULIA_ENG_TQ_TRANS", "path": "Control", "fmt": { "len": 16, "max": 65035, "min": -500, "add": -500, "unit": "newtonMeters" }, "name": "Engine torque from the transmission computer"}
   ]},
 { "hdr": "DA18", "rax": "18", "dbg": true, "cmd": {"22": "1C43"}, "freq": 5,
   "signals": [
@@ -71,6 +271,53 @@
 { "hdr": "DA18", "rax": "18", "dbg": true, "cmd": {"22": "1C47"}, "freq": 5,
   "signals": [
     {"id": "GIULIA_EVEN_CLU_T", "path": "Transmission", "fmt": { "len": 16, "max": 32717, "min": -32818, "add": -50, "sign": true, "unit": "celsius" }, "name": "Even clutch temperature"}
+  ]},
+{ "hdr": "DA2A", "rax": "2A", "dbg": true, "cmd": {"22": "083C"}, "freq": 0.25,
+  "signals": [
+    {"id": "GIULIA_STEER_ANG", "path": "Control", "fmt": { "len": 16, "max": 2047, "min": -2048, "div": 16, "sign": true, "unit": "degrees" }, "name": "Steering angle"}
+  ]},
+{ "hdr": "DA40", "rax": "40", "dbg": true, "cmd": {"22": "0131"}, "freq": 1,
+  "signals": [
+    {"id": "GIULIA_KEY_IGN_POS", "path": "Control", "fmt": { "len": 8, "max": 255, "unit": "scalar" }, "name": "Key ignition position"}
+  ]},
+{ "hdr": "DA40", "rax": "40", "dbg": true, "cmd": {"22": "0133"}, "freq": 1,
+  "signals": [
+    {"id": "GIULIA_EXTERNAL_LIGHT", "path": "Lights", "fmt": { "len": 16, "max": 65535, "unit": "scalar" }, "name": "External light switch"}
+  ]},
+{ "hdr": "DA40", "rax": "40", "dbg": true, "cmd": {"22": "1004"}, "freq": 5,
+  "signals": [
+    {"id": "GIULIA_BAT_V_BODY_COMPUTER", "path": "Control", "fmt": { "len": 8, "max": 25.5, "div": 10, "unit": "volts" }, "name": "Battery voltage, body computer"}
+  ]},
+{ "hdr": "DA40", "rax": "40", "dbg": true, "cmd": {"22": "1005"}, "freq": 5,
+  "signals": [
+    {"id": "GIULIA_BAT_ST_CHG_BATSENS",  "path": "Control", "fmt": {"bix": 8,  "len": 8,  "max": 255,                                             "unit": "percent" }, "name": "Battery state of charge from the battery sensor"},
+    {"id": "GIULIA_BAT_T_BATSENS",       "path": "Control", "fmt": {"bix": 48, "len": 8,  "max": 215,   "min": -40,              "add": -40,      "unit": "celsius" }, "name": "Battery temperature from the battery sensor"},
+    {"id": "GIULIA_BAT_V_BATSENS",       "path": "Control", "fmt": {"bix": 72, "len": 16, "max": 81.91,              "div": 800,                  "unit": "volts"   }, "name": "Battery voltage from the battery sensor"},
+    {"id": "GIULIA_BAT_CURRENT_BATSENS", "path": "Control", "fmt": {"bix": 88, "len": 16, "max": 262,   "min": -262, "div": 125, "add": -262.144, "unit": "amps"    }, "name": "Battery current from the battery sensor"}
+  ]},
+{ "hdr": "DA60", "rax": "60", "dbg": true, "cmd": {"22": "0104"}, "freq": 1,
+  "signals": [
+    {"id": "GIULIA_INSTRUMENT_CLUSTER", "path": "Control", "fmt": { "len": 8, "max": 255, "unit": "scalar" }, "name": "Instrument cluster brightness"}
+  ]},
+{ "hdr": "DAC7", "rax": "C7", "dbg": true, "cmd": {"22": "40B1"}, "freq": 15,
+  "signals": [
+    {"id": "GIULIA_TIRE_P_FL", "path": "Control", "fmt": {           "len": 16, "max": 65.53,             "div": 1000,             "unit": "bars"    }, "name": "Tire pressure front left"},
+    {"id": "GIULIA_TIRE_T_FL", "path": "Control", "fmt": {"bix": 32, "len": 8,  "max": 205,   "min": -50,              "add": -50, "unit": "celsius" }, "name": "Tire temperature front left"}
+  ]},
+{ "hdr": "DAC7", "rax": "C7", "dbg": true, "cmd": {"22": "40B2"}, "freq": 15,
+  "signals": [
+    {"id": "GIULIA_TIRE_P_FR", "path": "Control", "fmt": {           "len": 16, "max": 65.53,             "div": 1000,             "unit": "bars"    }, "name": "Tire pressure front right"},
+    {"id": "GIULIA_TIRE_T_FR", "path": "Control", "fmt": {"bix": 32, "len": 8,  "max": 205,   "min": -50,              "add": -50, "unit": "celsius" }, "name": "Tire temperature front right"}
+  ]},
+{ "hdr": "DAC7", "rax": "C7", "dbg": true, "cmd": {"22": "40B3"}, "freq": 15,
+  "signals": [
+    {"id": "GIULIA_TIRE_P_RL", "path": "Control", "fmt": {           "len": 16, "max": 65.53,             "div": 1000,             "unit": "bars"    }, "name": "Tire pressure rear left"},
+    {"id": "GIULIA_TIRE_T_RL", "path": "Control", "fmt": {"bix": 32, "len": 8,  "max": 205,   "min": -50,              "add": -50, "unit": "celsius" }, "name": "Tire temperature rear left"}
+  ]},
+{ "hdr": "DAC7", "rax": "C7", "dbg": true, "cmd": {"22": "40B4"}, "freq": 15,
+  "signals": [
+    {"id": "GIULIA_TIRE_P_RR", "path": "Control", "fmt": {           "len": 16, "max": 65.53,             "div": 1000,             "unit": "bars"    }, "name": "Tire pressure rear right"},
+    {"id": "GIULIA_TIRE_T_RR", "path": "Control", "fmt": {"bix": 32, "len": 8,  "max": 205,   "min": -50,              "add": -50, "unit": "celsius" }, "name": "Tire temperature rear right"}
   ]}
 ]
 }
