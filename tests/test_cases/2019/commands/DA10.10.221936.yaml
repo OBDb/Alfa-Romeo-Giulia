@@ -1,5 +1,14 @@
 command_id: DA10.10.221936
 test_cases:
 - expected_values:
+    GIULIA_TURBO_INLET_AIR_T_V: 2.0918
+  response: 18DAF1100562193651B6
+- expected_values:
+    GIULIA_TURBO_INLET_AIR_T_V: 2.2334
+  response: 18DAF11005621936573E
+- expected_values:
+    GIULIA_TURBO_INLET_AIR_T_V: 2.3898
+  response: 18DAF110056219365D5A
+- expected_values:
     GIULIA_TURBO_INLET_AIR_T_V: 2.5512
   response: 18DAF1100562193663A8

@@ -3,3 +3,6 @@ test_cases:
 - expected_values:
     GIULIA_VARIABLE_OIL_PMP_POS: 5
   response: 18DAF1100462194F05
+- expected_values:
+    GIULIA_VARIABLE_OIL_PMP_POS: 7
+  response: 18DAF1100462194F07

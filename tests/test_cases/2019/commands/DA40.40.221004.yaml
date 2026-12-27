@@ -1,5 +1,20 @@
 command_id: DA40.40.221004
 test_cases:
 - expected_values:
+    GIULIA_BAT_V_BODY_COMPUTER: 12.3
+  response: 18DAF140046210047B
+- expected_values:
+    GIULIA_BAT_V_BODY_COMPUTER: 12.4
+  response: 18DAF140046210047C
+- expected_values:
+    GIULIA_BAT_V_BODY_COMPUTER: 13.7
+  response: 18DAF1400462100489
+- expected_values:
+    GIULIA_BAT_V_BODY_COMPUTER: 13.8
+  response: 18DAF140046210048A
+- expected_values:
     GIULIA_BAT_V_BODY_COMPUTER: 13.9
   response: 18DAF140046210048B
+- expected_values:
+    GIULIA_BAT_V_BODY_COMPUTER: 14
+  response: 18DAF140046210048C

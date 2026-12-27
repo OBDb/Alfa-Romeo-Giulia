@@ -4,5 +4,5 @@ test_cases:
     GIULIA_GEARBOX_OIL_T: 64
   response: 18DAF118046204FE68
 - expected_values:
-    GIULIA_GEARBOX_OIL_T: 65
-  response: 18DAF118046204FE69
+    GIULIA_GEARBOX_OIL_T: 83
+  response: 18DAF118046204FE7B

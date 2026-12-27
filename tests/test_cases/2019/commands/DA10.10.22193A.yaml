@@ -3,3 +3,6 @@ test_cases:
 - expected_values:
     GIULIA_BOOST_OVERPRESSURE: 0
   response: 18DAF1100562193A0000
+- expected_values:
+    GIULIA_BOOST_OVERPRESSURE: 214
+  response: 18DAF1100562193A5398

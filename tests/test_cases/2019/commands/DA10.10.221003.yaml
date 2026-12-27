@@ -1,0 +1,8 @@
+command_id: DA10.10.221003
+test_cases:
+- expected_values:
+    GIULIA_ECT: 91.06
+  response: 18DAF110056210031999
+- expected_values:
+    GIULIA_ECT: 92.96
+  response: 18DAF1100562100319F8

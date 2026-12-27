@@ -1,0 +1,5 @@
+command_id: DA10.10.221001
+test_cases:
+- expected_values:
+    GIULIA_FUEL_TANK_LEVEL: 58.82353
+  response: 18DAF1100462100196

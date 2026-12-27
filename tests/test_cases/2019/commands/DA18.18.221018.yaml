@@ -1,11 +1,11 @@
 command_id: DA18.18.221018
 test_cases:
 - expected_values:
-    GIULIA_ENG_TQ_TRANS: -20
-  response: 18DAF1180562101801E0
+    GIULIA_ENG_TQ_TRANS: -500
+  response: 18DAF118056210180000
 - expected_values:
-    GIULIA_ENG_TQ_TRANS: -18
-  response: 18DAF1180562101801E2
+    GIULIA_ENG_TQ_TRANS: 11
+  response: 18DAF1180562101801FF
 - expected_values:
-    GIULIA_ENG_TQ_TRANS: -17
-  response: 18DAF1180562101801E3
+    GIULIA_ENG_TQ_TRANS: 331
+  response: 18DAF11805621018033F

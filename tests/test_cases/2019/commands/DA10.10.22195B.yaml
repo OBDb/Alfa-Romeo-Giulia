@@ -1,5 +1,14 @@
 command_id: DA10.10.22195B
 test_cases:
 - expected_values:
+    GIULIA_BOOST_P_SENS_V: 0.5492
+  response: 18DAF1100562195B1574
+- expected_values:
     GIULIA_BOOST_P_SENS_V: 0.5724
   response: 18DAF1100562195B165C
+- expected_values:
+    GIULIA_BOOST_P_SENS_V: 0.9776
+  response: 18DAF1100562195B2630
+- expected_values:
+    GIULIA_BOOST_P_SENS_V: 1.1706
+  response: 18DAF1100562195B2DBA

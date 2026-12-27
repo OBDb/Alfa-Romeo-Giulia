@@ -3,3 +3,9 @@ test_cases:
 - expected_values:
     GIULIA_CURRENT_ENGAGED_GEAR: 0
   response: 18DAF1100462192D00
+- expected_values:
+    GIULIA_CURRENT_ENGAGED_GEAR: 4
+  response: 18DAF1100462192D04
+- expected_values:
+    GIULIA_CURRENT_ENGAGED_GEAR: 6
+  response: 18DAF1100462192D06

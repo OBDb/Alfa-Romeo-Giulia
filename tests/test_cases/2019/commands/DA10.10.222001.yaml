@@ -3,3 +3,27 @@ test_cases:
 - expected_values:
     GIULIA_ODO_2001: 246809.4
   response: 18DAF1100662200125A8FE
+- expected_values:
+    GIULIA_ODO_2001: 246809.6
+  response: 18DAF1100662200125A900
+- expected_values:
+    GIULIA_ODO_2001: 246810.5
+  response: 18DAF1100662200125A909
+- expected_values:
+    GIULIA_ODO_2001: 246836
+  response: 18DAF1100662200125AA08
+- expected_values:
+    GIULIA_ODO_2001: 246839
+  response: 18DAF1100662200125AA26
+- expected_values:
+    GIULIA_ODO_2001: 246841.9
+  response: 18DAF1100662200125AA43
+- expected_values:
+    GIULIA_ODO_2001: 246854.9
+  response: 18DAF1100662200125AAC5
+- expected_values:
+    GIULIA_ODO_2001: 246857.6
+  response: 18DAF1100662200125AAE0
+- expected_values:
+    GIULIA_ODO_2001: 246857.9
+  response: 18DAF1100662200125AAE3

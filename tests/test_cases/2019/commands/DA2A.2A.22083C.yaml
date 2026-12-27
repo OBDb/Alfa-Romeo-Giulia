@@ -1,8 +1,11 @@
 command_id: DA2A.2A.22083C
 test_cases:
 - expected_values:
-    GIULIA_STEER_ANG: 13.5625
-  response: 18DAF12A0562083C00D9
+    GIULIA_STEER_ANG: 0.5625
+  response: 18DAF12A0562083C0009
 - expected_values:
-    GIULIA_STEER_ANG: 13.6875
-  response: 18DAF12A0562083C00DB
+    GIULIA_STEER_ANG: 15.4375
+  response: 18DAF12A0562083C00F7
+- expected_values:
+    GIULIA_STEER_ANG: -6.875
+  response: 18DAF12A0562083CFF92
