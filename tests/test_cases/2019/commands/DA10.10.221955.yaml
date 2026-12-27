@@ -3,3 +3,9 @@ test_cases:
 - expected_values:
     GIULIA_BAT_V: 13.92
   response: 18DAF110056219556CC0
+- expected_values:
+    GIULIA_BAT_V: 14.04
+  response: 18DAF110056219556DB0
+- expected_values:
+    GIULIA_BAT_V: 14.08
+  response: 18DAF110056219556E00

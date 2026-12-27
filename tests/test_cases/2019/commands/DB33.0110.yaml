@@ -1,14 +1,14 @@
 command_id: DB33.0110
 test_cases:
 - expected_values:
+    MAF: 6.91
+  response: 18DAF11004411002B3
+- expected_values:
     MAF: 7.69
   response: 18DAF1100441100301
 - expected_values:
-    MAF: 7.83
-  response: 18DAF110044110030F
+    MAF: 58.86
+  response: 18DAF11004411016FE
 - expected_values:
-    MAF: 8.13
-  response: 18DAF110044110032D
-- expected_values:
-    MAF: 8.38
-  response: 18DAF1100441100346
+    MAF: 113.49
+  response: 18DAF1100441102C55

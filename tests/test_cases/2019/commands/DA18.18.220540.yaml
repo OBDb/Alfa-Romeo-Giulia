@@ -3,3 +3,6 @@ test_cases:
 - expected_values:
     GIULIA_DRIVE_MODE_SELECTOR_0540: 5
   response: 18DAF1180762054000000500
+- expected_values:
+    GIULIA_DRIVE_MODE_SELECTOR_0540: 21
+  response: 18DAF1180762054000021500

@@ -3,3 +3,15 @@ test_cases:
 - expected_values:
     GIULIA_ODO_3814: 246803.814
   response: 18DAF110076238140EB5ED66
+- expected_values:
+    GIULIA_ODO_3814: 246805.515
+  response: 18DAF110076238140EB5F40B
+- expected_values:
+    GIULIA_ODO_3814: 246810.314
+  response: 18DAF110076238140EB606CA
+- expected_values:
+    GIULIA_ODO_3814: 246815.232
+  response: 18DAF110076238140EB61A00
+- expected_values:
+    GIULIA_ODO_3814: 246849.278
+  response: 18DAF110076238140EB69EFE

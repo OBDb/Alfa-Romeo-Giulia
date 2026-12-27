@@ -1,0 +1,8 @@
+command_id: DA10.10.221009
+test_cases:
+- expected_values:
+    GIULIA_TIME_SINCE_ENG_START: 12.5
+  response: 18DAF110056210090032
+- expected_values:
+    GIULIA_TIME_SINCE_ENG_START: 14.25
+  response: 18DAF110056210090039

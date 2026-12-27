@@ -3,3 +3,12 @@ test_cases:
 - expected_values:
     GIULIA_AIR_FLOW_METER_T: 14.66
   response: 18DAF1100562193F0AAD
+- expected_values:
+    GIULIA_AIR_FLOW_METER_T: 14.76
+  response: 18DAF1100562193F0AB2
+- expected_values:
+    GIULIA_AIR_FLOW_METER_T: 17.66
+  response: 18DAF1100562193F0B43
+- expected_values:
+    GIULIA_AIR_FLOW_METER_T: 20.16
+  response: 18DAF1100562193F0BC0

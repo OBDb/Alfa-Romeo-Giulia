@@ -1,0 +1,8 @@
+command_id: DA10.10.221000
+test_cases:
+- expected_values:
+    GIULIA_RPM: 829
+  response: 18DAF110056210000CF4
+- expected_values:
+    GIULIA_RPM: 1150
+  response: 18DAF1100562100011F8

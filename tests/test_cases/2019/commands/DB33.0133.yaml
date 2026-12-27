@@ -5,3 +5,21 @@ test_cases:
   response: |-
     18DAF10103413363
     18DAF11003413363
+- expected_values:
+    BARO: 100
+  response: |-
+    18DAF10103413364
+    18DAF11003413364
+- expected_values:
+    BARO: 99
+  response: |-
+    18DAF11003413363
+    18DAF10103413363
+- expected_values:
+    BARO: 100
+  response: 18DAF11003413364
+- expected_values:
+    BARO: 100
+  response: |-
+    18DAF11003413364
+    18DAF10103413364

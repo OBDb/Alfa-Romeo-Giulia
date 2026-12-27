@@ -1,0 +1,11 @@
+command_id: DA10.10.221924
+test_cases:
+- expected_values:
+    GIULIA_THROTTLE_1: 0
+  response: 18DAF110056219240000
+- expected_values:
+    GIULIA_THROTTLE_1: 3.24559
+  response: 18DAF11005621924084F
+- expected_values:
+    GIULIA_THROTTLE_1: 13.71939
+  response: 18DAF11005621924231F

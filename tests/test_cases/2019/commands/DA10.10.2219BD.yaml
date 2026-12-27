@@ -3,3 +3,12 @@ test_cases:
 - expected_values:
     GIULIA_BAT_ST_CHG: 63
   response: 18DAF110046219BD3F
+- expected_values:
+    GIULIA_BAT_ST_CHG: 64
+  response: 18DAF110046219BD40
+- expected_values:
+    GIULIA_BAT_ST_CHG: 67
+  response: 18DAF110046219BD43
+- expected_values:
+    GIULIA_BAT_ST_CHG: 68
+  response: 18DAF110046219BD44

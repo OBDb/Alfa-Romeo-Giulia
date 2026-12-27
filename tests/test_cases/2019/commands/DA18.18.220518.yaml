@@ -2,4 +2,16 @@ command_id: DA18.18.220518
 test_cases:
 - expected_values:
     GIULIA_DRIVE_MODE_SELECTOR_0518: 0
+  response: 18DAF118056205180001
+- expected_values:
+    GIULIA_DRIVE_MODE_SELECTOR_0518: 0
   response: 18DAF118056205180003
+- expected_values:
+    GIULIA_DRIVE_MODE_SELECTOR_0518: 0
+  response: 18DAF118056205180009
+- expected_values:
+    GIULIA_DRIVE_MODE_SELECTOR_0518: 32
+  response: 18DAF118056205182009
+- expected_values:
+    GIULIA_DRIVE_MODE_SELECTOR_0518: 32
+  response: 18DAF11805620518200C

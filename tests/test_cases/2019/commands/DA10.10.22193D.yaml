@@ -1,5 +1,14 @@
 command_id: DA10.10.22193D
 test_cases:
 - expected_values:
+    GIULIA_AIR_MASS_REQ: 333.33333
+  response: 18DAF1100562193D03E8
+- expected_values:
+    GIULIA_AIR_MASS_REQ: 364.33333
+  response: 18DAF1100562193D0445
+- expected_values:
     GIULIA_AIR_MASS_REQ: 374.33333
   response: 18DAF1100562193D0463
+- expected_values:
+    GIULIA_AIR_MASS_REQ: 451
+  response: 18DAF1100562193D0549

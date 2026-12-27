@@ -3,3 +3,6 @@ test_cases:
 - expected_values:
     GIULIA_TURBO_CTRL_STAT: 0
   response: 18DAF1100462196300
+- expected_values:
+    GIULIA_TURBO_CTRL_STAT: 4
+  response: 18DAF1100462196304

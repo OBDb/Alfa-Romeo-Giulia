@@ -3,3 +3,12 @@ test_cases:
 - expected_values:
     GIULIA_BOOST_P_REQ: -0.074
   response: 18DAF11005621959839E
+- expected_values:
+    GIULIA_BOOST_P_REQ: -0.036
+  response: 18DAF1100562195983C4
+- expected_values:
+    GIULIA_BOOST_P_REQ: 0.029
+  response: 18DAF110056219598405
+- expected_values:
+    GIULIA_BOOST_P_REQ: 0.149
+  response: 18DAF11005621959847D
