@@ -1,0 +1,5 @@
+command_id: DA10.10.2219BD
+test_cases:
+- expected_values:
+    GIULIA_BAT_ST_CHG: 63
+  response: 18DAF110046219BD3F

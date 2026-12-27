@@ -1,0 +1,5 @@
+command_id: DA10.10.22195A
+test_cases:
+- expected_values:
+    GIULIA_BOOST_P: -0.437
+  response: 18DAF1100562195A8233

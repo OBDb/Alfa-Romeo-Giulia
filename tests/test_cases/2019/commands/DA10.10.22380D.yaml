@@ -1,0 +1,5 @@
+command_id: DA10.10.22380D
+test_cases:
+- expected_values:
+    GIULIA_OIL_CHANGE_CNT_MANUAL: 0
+  response: 18DAF1100462380D00

@@ -1,0 +1,5 @@
+command_id: DA10.10.222003
+test_cases:
+- expected_values:
+    GIULIA_NUM_PROGRAMMINGS: 4
+  response: 18DAF1100462200304

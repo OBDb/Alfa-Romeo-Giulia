@@ -1,0 +1,5 @@
+command_id: DA10.10.223969
+test_cases:
+- expected_values:
+    GIULIA_TIME_LOW_OIL_P_WHILE: 6602
+  response: 18DAF1100562396919CA

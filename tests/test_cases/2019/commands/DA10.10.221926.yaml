@@ -1,0 +1,5 @@
+command_id: DA10.10.221926
+test_cases:
+- expected_values:
+    GIULIA_THROTTLE_3: 20.47526
+  response: 18DAF1100562192613A8

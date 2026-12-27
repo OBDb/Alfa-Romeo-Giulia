@@ -1,0 +1,5 @@
+command_id: DA10.10.22193C
+test_cases:
+- expected_values:
+    GIULIA_AIR_MASS_MEAS: 324.33333
+  response: 18DAF1100562193C03CD

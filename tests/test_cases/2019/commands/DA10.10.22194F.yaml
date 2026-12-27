@@ -1,0 +1,5 @@
+command_id: DA10.10.22194F
+test_cases:
+- expected_values:
+    GIULIA_VARIABLE_OIL_PMP_POS: 5
+  response: 18DAF1100462194F05

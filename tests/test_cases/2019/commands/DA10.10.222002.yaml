@@ -1,0 +1,5 @@
+command_id: DA10.10.222002
+test_cases:
+- expected_values:
+    GIULIA_ODO_LAST_PROGRAMMING: 192048.2
+  response: 18DAF110066220021D4DE2

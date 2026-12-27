@@ -1,0 +1,5 @@
+command_id: DA10.10.22194E
+test_cases:
+- expected_values:
+    GIULIA_ENG_OIL_LEVEL_10: 75
+  response: 18DAF1100562194E02EE

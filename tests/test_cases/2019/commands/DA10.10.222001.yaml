@@ -1,0 +1,5 @@
+command_id: DA10.10.222001
+test_cases:
+- expected_values:
+    GIULIA_ODO_2001: 246809.4
+  response: 18DAF1100662200125A8FE

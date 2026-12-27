@@ -1,0 +1,5 @@
+command_id: DA40.40.220131
+test_cases:
+- expected_values:
+    GIULIA_KEY_IGN_POS: 20
+  response: 18DAF1400462013114

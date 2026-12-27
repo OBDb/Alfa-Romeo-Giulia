@@ -1,0 +1,5 @@
+command_id: DA40.40.220133
+test_cases:
+- expected_values:
+    GIULIA_EXTERNAL_LIGHT: 16
+  response: 18DAF140056201330010

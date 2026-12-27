@@ -1,0 +1,5 @@
+command_id: DA10.10.22194D
+test_cases:
+- expected_values:
+    GIULIA_OIL_P_STAT: 2
+  response: 18DAF1100462194D02

@@ -1,0 +1,5 @@
+command_id: DA10.10.223813
+test_cases:
+- expected_values:
+    GIULIA_OIL_QUALITY: 80
+  response: 18DAF11005623813CCCC

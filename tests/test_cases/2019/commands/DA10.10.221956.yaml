@@ -1,0 +1,5 @@
+command_id: DA10.10.221956
+test_cases:
+- expected_values:
+    GIULIA_AIR_P: 98.9
+  response: 18DAF1100562195683DD

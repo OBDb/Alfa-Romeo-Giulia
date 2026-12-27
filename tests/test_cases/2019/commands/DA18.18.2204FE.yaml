@@ -1,0 +1,8 @@
+command_id: DA18.18.2204FE
+test_cases:
+- expected_values:
+    GIULIA_GEARBOX_OIL_T: 64
+  response: 18DAF118046204FE68
+- expected_values:
+    GIULIA_GEARBOX_OIL_T: 65
+  response: 18DAF118046204FE69

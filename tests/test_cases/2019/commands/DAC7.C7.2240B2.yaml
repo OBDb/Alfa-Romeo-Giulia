@@ -1,0 +1,8 @@
+command_id: DAC7.C7.2240B2
+test_cases:
+- expected_values:
+    GIULIA_TIRE_P_FR: 2.772
+    GIULIA_TIRE_T_FR: 13
+  response: |-
+    18DAF1C7100B6240B20AD400
+    18DAF1C721003F0AC2DCD400
