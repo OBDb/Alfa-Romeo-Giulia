@@ -1,0 +1,7 @@
+command_id: DA10.10.221B0D
+test_cases:
+- expected_values:
+    GIULIA_START_STOP_TEMPORARY: 36
+  response: |-
+    18DAF110100C621B0D002000
+    18DAF11021000000002400

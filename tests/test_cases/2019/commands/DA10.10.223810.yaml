@@ -1,0 +1,5 @@
+command_id: DA10.10.223810
+test_cases:
+- expected_values:
+    GIULIA_DIST_NEXT_OIL_CHANGE: 24000
+  response: 18DAF110056238100960

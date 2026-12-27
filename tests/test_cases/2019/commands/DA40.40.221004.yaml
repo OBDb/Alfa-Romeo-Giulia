@@ -1,0 +1,5 @@
+command_id: DA40.40.221004
+test_cases:
+- expected_values:
+    GIULIA_BAT_V_BODY_COMPUTER: 13.9
+  response: 18DAF140046210048B

@@ -1,0 +1,5 @@
+command_id: DA10.10.221963
+test_cases:
+- expected_values:
+    GIULIA_TURBO_CTRL_STAT: 0
+  response: 18DAF1100462196300

@@ -1,0 +1,5 @@
+command_id: DA10.10.22380E
+test_cases:
+- expected_values:
+    GIULIA_ODO_LAST_OIL_CHANGE: 244865
+  response: 18DAF1100662380E255D0A

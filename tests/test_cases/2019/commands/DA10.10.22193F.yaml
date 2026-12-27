@@ -1,0 +1,5 @@
+command_id: DA10.10.22193F
+test_cases:
+- expected_values:
+    GIULIA_AIR_FLOW_METER_T: 14.66
+  response: 18DAF1100562193F0AAD

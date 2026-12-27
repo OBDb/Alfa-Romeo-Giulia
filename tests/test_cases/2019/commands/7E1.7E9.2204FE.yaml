@@ -1,0 +1,11 @@
+command_id: 7E1.7E9.2204FE
+test_cases:
+- expected_values:
+    GIULIA_ATF_T: 147.2
+  response: 7E9046204FE68
+- expected_values:
+    GIULIA_ATF_T: 149
+  response: 7E9046204FE69
+- expected_values:
+    GIULIA_ATF_T: 150.8
+  response: 7E9046204FE6A

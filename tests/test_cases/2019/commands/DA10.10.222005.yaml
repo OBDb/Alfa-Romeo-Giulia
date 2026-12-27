@@ -1,0 +1,5 @@
+command_id: DA10.10.222005
+test_cases:
+- expected_values:
+    GIULIA_MAX_RPM: 0
+  response: 18DAF1100462200500

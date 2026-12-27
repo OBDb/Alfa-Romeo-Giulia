@@ -1,0 +1,5 @@
+command_id: DA10.10.221955
+test_cases:
+- expected_values:
+    GIULIA_BAT_V: 13.92
+  response: 18DAF110056219556CC0

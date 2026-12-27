@@ -1,0 +1,5 @@
+command_id: DA10.10.22380C
+test_cases:
+- expected_values:
+    GIULIA_OIL_CHANGE_CNT: 23
+  response: 18DAF1100462380C17
